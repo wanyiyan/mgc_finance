@@ -1,0 +1,12 @@
+# Financial data and generated reports: keep the folders, ignore their contents
+bank_statements/*
+!bank_statements/.gitkeep
+expense_outputs/*
+!expense_outputs/.gitkeep
+revenue_outputs/*
+!revenue_outputs/.gitkeep
+income_statements/*
+!income_statements/.gitkeep
+
+# Python virtual environment
+.venv3.14/
